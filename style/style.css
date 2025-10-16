@@ -1,0 +1,410 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+:root {
+  --primary-color: #001f51;
+  --secondary-color: #d00000;
+  --active-color: #940f14;
+  --tertiary-color: #ffffff;
+  --border-color: #b8b8b8;
+  --text-color: #000000;
+  --loan-bg: #f3f3f3;
+}
+.container {
+  max-width: 1200px;
+  padding: 0 15px;
+  margin: 0 auto;
+  width: 100%;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+.col60 {
+  width: 58.35%;
+  padding: 0 15px;
+}
+.col40 {
+  width: 41.65%;
+  padding: 0 15px;
+}
+.col50 {
+  width: 50%;
+  padding: 0 15px;
+}
+.col33 {
+  width: 33%;
+  padding: 0 15px;
+}
+.col100 {
+  width: 100%;
+  padding: 0 15px;
+}
+.btn {
+  padding: 18.5px 30.5px;
+  color: var(--tertiary-color);
+  border-radius: 7px;
+  transition: all 0.3s linear;
+}
+
+.primary-btn {
+  background-color: var(--primary-color);
+}
+.primary-btn:hover {
+  background-color: var(--secondary-color);
+}
+.secondary-btn {
+  background-color: var(--secondary-color);
+  padding: 18.5px 36.5px;
+}
+.secondary-btn:hover {
+  background-color: var(--primary-color);
+}
+.title1 {
+  font-family: "Inter", sans-serif;
+  font-size: 100px;
+  font-weight: 400;
+  color: var(--primary-color);
+}
+.title2 {
+  font-weight: 400;
+  font-size: 50px;
+  font-family: "Inter", sans-serif;
+  color: var(--primary-color);
+}
+.title2 > span {
+  font-weight: bold;
+  font-style: italic;
+  color: var(--secondary-color);
+}
+/* Header Section */
+
+.hdr-sec {
+  padding: 20px 0;
+}
+nav,
+.nav-collapsed,
+.nav-collapsed > ul {
+  display: flex;
+  align-items: center;
+}
+.nav-collapsed {
+  margin-left: auto;
+}
+
+.nav-logo {
+  width: 208.49px;
+}
+.nav-logo > a {
+  width: 100%;
+  height: 100%;
+}
+.nav-logo > a > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.nav-links {
+  margin-right: 35px;
+  font-size: 18px;
+  color: var(--primary-color);
+}
+.active {
+  color: var(--active-color);
+}
+.nav-toggler {
+  display: none;
+}
+.nav-toggler > button {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  margin-left: 10px;
+}
+.nav-toggler {
+  position: relative;
+}
+.toggle-list {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  right: 0;
+  background-color: var(--tertiary-color);
+  padding: 10px 30px;
+}
+.toggle-list {
+  display: none;
+}
+/* Banner Section */
+
+.banner-sec {
+  padding: 20px 0;
+  display: flex;
+  min-height: 100vh;
+  background: url(../assets/Banner-bg.png) no-repeat center/cover;
+  align-items: center;
+  justify-content: center;
+}
+.banner-row {
+  align-items: center;
+}
+.banner-cntn > .title1 > span {
+  color: var(--secondary-color);
+  font-style: italic;
+  font-weight: bold;
+}
+.banner-cntn > p {
+  max-width: 571px;
+  font-size: 18px;
+  color: var(--primary-color);
+  margin-block: 35px;
+}
+.sign-up-form {
+  background-color: var(--tertiary-color);
+  padding: 40px 19px;
+  border-radius: 20px;
+  max-width: 468px;
+  margin: 0 auto;
+}
+.sign-up-hdr {
+  font-size: 24px;
+  font-style: "Inter", sans-serif;
+  font-weight: 500;
+  color: var(--primary-color);
+  max-width: 468px;
+  text-align: center;
+  margin: 0 auto 47px;
+  text-transform: capitalize;
+}
+.sign-up-input {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.sign-up-btn {
+  width: 100%;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+}
+/* Team Section */
+.team-sec {
+  padding: 100px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.team-row {
+  align-items: center;
+}
+.team-img {
+  max-width: 568px;
+}
+.team-img > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team-cntn > p {
+  font-size: 18px;
+  color: var(--text-color);
+  max-width: 539px;
+  margin-block: 37px;
+}
+.team-btn {
+  padding: 17px 36px;
+}
+/* Loan Section */
+.loan-sec {
+  padding: 100px 0;
+  background-color: var(--loan-bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.loan-row {
+  justify-content: center;
+}
+.loan-hdr {
+  text-align: center;
+}
+.loan-hdr > p {
+  max-width: 777px;
+  font-size: 18px;
+  color: var(--text-color);
+  margin: 40px auto;
+}
+.card {
+  max-width: 370px;
+  background-color: var(--tertiary-color);
+  padding: 15px;
+  border-radius: 20px;
+  margin: 20px auto 0;
+}
+.card-img {
+  width: 100%;
+  height: 285px;
+}
+.card-img > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card-cntn > p {
+  font-size: 23px;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+.loan-btn {
+  margin-top: 21px;
+  text-align: center;
+}
+/* Footer Section */
+
+.ftr-sec {
+  padding: 53px 0;
+  background: var(--primary-color) url(../assets/Footer-bg.png) no-repeat
+    center/cover;
+  background-blend-mode: soft-light;
+}
+.ftr-logo {
+  width: fit-content;
+  margin: 0 auto;
+}
+.ftr-logo > a {
+  width: 312px;
+}
+.ftr-logo > a > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* margin: 0 auto; */
+}
+.ftr-btm > p {
+  font-size: 18px;
+  color: var(--tertiary-color);
+  text-align: center;
+  padding-right: 20;
+  margin-top: 53px;
+}
+.ftr-btm > p > a {
+  color: var(--tertiary-color);
+  font-size: 18px;
+  padding-left: 20px;
+  border-left: 2px solid var(--tertiary-color);
+}
+@media screen and (max-width: 1200px) {
+  .col60 {
+    width: 100%;
+  }
+  .col40 {
+    width: 100%;
+  }
+  .col33 {
+    width: 50%;
+  }
+  /* Banner Section */
+
+  .sign-up-form {
+    margin-block: 40px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .col50 {
+    width: 100%;
+  }
+  /* Header Section */
+  .nav-collapsed {
+    display: none;
+  }
+  .nav-toggler {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    font-size: 1.6rem;
+  }
+  .nav-toggler > i {
+    margin-left: 20px;
+  }
+  /* Team Section */
+  .team-img,
+  .team-cntn {
+    margin: 20px auto;
+  }
+  .team-cntn {
+    text-align: center;
+  }
+  .team-cntn > p {
+    margin: 20px auto 20px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .col33 {
+    width: 100%;
+  }
+  .title1 {
+    font-size: 50px;
+  }
+  .btn {
+    padding: 12px 25px;
+    font-size: 12px;
+  }
+  /* Header Section */
+  .nav-logo > a {
+    width: 130px;
+  }
+  .nav-toggler {
+    font-size: 1rem;
+  }
+  /* Banner Section */
+  .sign-up-hdr {
+    font-size: 16px;
+  }
+  .sign-up-input {
+    font-size: 16px;
+  }
+  /* Team Section */
+  .team-sec {
+    padding: 50px 0;
+  }
+  /* Loan Section */
+  .loan-sec {
+    padding: 50px 0;
+  }
+  /* Footer Section */
+  .ftr-logo > a {
+    width: 140px;
+  }
+  .ftr-logo > a > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .ftr-btm > p {
+    margin-top: 25px;
+  }
+}
